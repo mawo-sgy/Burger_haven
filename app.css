@@ -1,0 +1,394 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #2a9d8f;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Home Page */
+
+.navigation {
+    max-width: 1000px;       
+    width: 90%;             
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;              
+    background-color: #e76f51;
+    font-size: 20px;        
+    font-weight: 700;
+    border-radius: 20px;
+    margin: 20px auto;       
+    padding: 10px 20px;      
+}
+
+.nav-link {
+    color: #264653;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    color: #527887;
+}
+
+.logo {
+    width: 100px;            
+}
+
+
+.hero-section {
+    width:100%;
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+    gap: 50px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.resto-name {
+    text-align: center;
+    color: #264d5d;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-left: 70px;
+}
+
+.resto-name h1{
+    font-size: 70px;
+    letter-spacing: -2px;
+    color: #264653;
+}
+
+
+.hero-section img {
+    width: 400px;
+    padding-left:100px ;
+}
+
+.btn-hero-section {
+    background-color: #e76f51;
+    font-size: 30px;
+    font-weight: 700;
+    color: #264653;
+    padding: 10px 50px;
+    border-radius: 30px;
+}
+
+.btn-hero-section:hover, .btn-hero-section:active {
+    background-color: #f68569;
+}
+
+/* Menu Page */
+
+.menu-navigation {
+    margin: 50px;
+}
+
+.menu-navigation ul{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background-color: #e9c46a;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 2px 2px 30px #e76f51;
+}
+
+.card img {
+    width: 230px;
+    text-align: center;
+}
+
+.grid-container {
+    width: 900px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px;
+    margin: auto;
+}
+
+.btn {
+    background-color: #e76f51;
+    color: #264653;
+    font-size: 20px;
+    padding: 5px 20px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.btn:hover, .btn:active {
+    background-color: #f68569;
+}
+
+.icon-quantities {
+    height: 30px;
+    width: 30px;
+}
+
+.quantity {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.title-menu {
+    color: #264653;
+    font-size: 40px;
+    letter-spacing: -2px;
+    font-weight: 900;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    text-align: center;
+    color: #264653;
+    text-decoration: underline;
+}
+
+ul {
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+i {
+  font-size: 35px;
+  cursor: pointer;
+  margin: 0 10px;
+  color: #264653;
+}
+
+span {
+    font-size: 20px;
+    color: #2a9d8f;
+}
+
+.bg-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(38, 70, 83, 0.85); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-card {
+    background-color: #e9c46a;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    position: relative;
+}
+
+.modal-card h2 {
+    color: #264653;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.modal-card p {
+    font-size: 18px;
+    color: #264653;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 25px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #264653;
+}
+
+.price {
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+    color: #264653;
+    font-weight: 600;
+}
+
+.price::before {
+    content: "$";
+}
+
+.add-to-cart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #e76f51;
+    color: #264653;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #f68569;
+}
+
+.add-to-cart i {
+    font-size: 20px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #e9c46a;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background-color: #e9c46a;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;      
+    justify-content: space-between;
+    text-align: center;        
+    min-height: 400px;       
+}
+
+.card img {
+    width: 230px;
+    height: auto;
+    object-fit: contain; 
+    margin-bottom: 15px;
+}
+
+.combo-section {
+    margin-top: 300px;
+    text-decoration: none;
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+
+.combo {
+    background-color: #e9c46a;
+    display: flex;
+    border-radius: 20px;
+    padding: 30px;
+    margin: auto;
+    margin-bottom: 20px;
+    width: 700px;
+    box-shadow: 2px 2px 30px #e76f51;
+}
+
+
+
+
+.combo-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.combo img {
+    width: 500px;
+}
+
+.combo-info a {
+    background-color: #e76f51;
+    color: #264653;
+    font-size: 20px;
+    padding: 5px 20px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.combo-info a:hover{
+    background-color: #f68569;
+}
+
+.combo-info p {
+    color: #264653;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 40px 20px;
+    font-family: 'Poppins', sans-serif;
+    color: #264653;
+}
+
+.site-footer .footer-logo img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.site-footer .footer-socials a {
+    color: #264653;
+    font-size: 18px;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.site-footer .footer-socials a:hover {
+    color: #e76f51;
+}
+
+.site-footer .footer-nav {
+    margin: 20px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.site-footer .footer-nav a {
+    color: #264653;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.site-footer .footer-nav a:hover {
+    color: #e76f51;
+}
+
+.site-footer .footer-copy {
+    font-size: 14px;
+    margin-top: 10px;
+    color: #264653;
+}
+
+.site-footer .footer-copy p {
+    margin: 5px 0 0 0;
+    font-size: 12px;
+    font-style: italic;
+}

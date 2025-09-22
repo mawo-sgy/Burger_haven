@@ -1,0 +1,243 @@
+.navigation {
+    max-width: 1000px;       /* ensures it doesn't exceed design width */
+    width: 90%;              /* responsive width */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;               /* moderate spacing between links */
+    background-color: #e76f51;
+    font-size: 20px;         /* consistent with your headings */
+    font-weight: 700;
+    border-radius: 20px;
+    margin: 20px auto;       /* centered horizontally */
+    padding: 10px 20px;      /* balanced vertical and horizontal padding */
+}
+
+.nav-link {
+    color: #264653;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    color: #527887;
+}
+
+.logo {
+    width: 100px;            
+}
+
+
+a{
+    text-decoration: none;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #2a9d8f;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* TITRE PANIER */
+h1 {
+    text-align: center;
+    color: #264653;   
+    margin-top: 40px;
+    font-size: 40px;
+}
+
+/* CART */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin: 20px auto;
+    max-width: 1000px;  
+}
+
+.cart-item {
+    background-color: #e9c46a;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.cart-item img {
+    width: 230px;
+}
+
+.quantity {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.quantity button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #e76f51;
+    color: #264653;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.quantity span {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.trash-btn {
+    margin-top: 10px;
+    cursor: pointer;
+    color: red;
+    font-size: 20px;
+}
+
+/* ---- STYLE DES CARTES PANIER ---- */
+.cart-item {
+    display: flex;
+    flex-direction: column;  
+    align-items: center;
+    gap: 15px;
+    background-color: #e9c46a;  
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* image */
+.cart-item img {
+    width: 230px;   
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* titre */
+.cart-item h2 {
+    font-size: 22px;
+    color: #264653;
+    margin: 0;
+    text-decoration: underline;
+}
+
+/* prix */
+.cart-item .price {
+    text-align: center;
+    font-size: 20px;
+    color: #264653;
+    font-weight: 600;
+    margin: 5px 0;
+}
+
+.cart-item .price::before {
+    content: "$";
+}
+
+/* quantité + boutons */
+.cart-item .quantity {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.cart-item .quantity button {
+    padding: 5px 15px;
+    border: none;
+    border-radius: 20px;
+    background-color: #e76f51; 
+    color: #264653;
+    font-weight: 700;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.cart-item .quantity button:hover {
+    background-color: #f68569;
+}
+
+.cart-item .quantity span {
+    font-size: 18px;
+    font-weight: 600;
+    color: #264653;
+}
+
+/* bouton poubelle */
+.cart-item .trash-btn {
+    margin-top: 10px;
+    cursor: pointer;
+    color: #e76f51;
+    font-size: 22px;
+    transition: color 0.3s;
+}
+
+.cart-item .trash-btn:hover {
+    color: #f68569;
+}
+
+.empty {
+    color: #264653;
+    font-size: 20px;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 40px 20px;
+    font-family: 'Poppins', sans-serif;
+    color: #264653;
+}
+
+.site-footer .footer-logo img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.site-footer .footer-socials a {
+    color: #264653;
+    font-size: 18px; 
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.site-footer .footer-socials a:hover {
+    color: #e76f51;
+}
+
+.site-footer .footer-nav {
+    margin: 20px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.site-footer .footer-nav a {
+    color: #264653;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.site-footer .footer-nav a:hover {
+    color: #e76f51;
+}
+
+.site-footer .footer-copy {
+    font-size: 14px;
+    margin-top: 10px;
+    color: #264653;
+}
+
+.site-footer .footer-copy p {
+    margin: 5px 0 0 0;
+    font-size: 12px;
+    font-style: italic;
+}
